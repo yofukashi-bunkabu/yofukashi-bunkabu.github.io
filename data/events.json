@@ -120,7 +120,8 @@
     "price": 500,
     "peatix": "https://peatix.com/event/5271499",
     "tunagate": "https://tunagate.com/circle/224201/events/642756",
-    "published": true
+    "published": true,
+    "canceled": true
   },
   {
     "id": "2026-12-06_eshi",
