@@ -78,7 +78,8 @@
     "price": 500,
     "peatix": "https://peatix.com/event/5271201",
     "tunagate": "https://tunagate.com/circle/224201/events/642691",
-    "published": true
+    "published": true,
+    "canceled": true
   },
   {
     "id": "2026-11-29_kobunsho",
@@ -91,7 +92,8 @@
     "price": 500,
     "peatix": "https://peatix.com/event/5271204",
     "tunagate": "https://tunagate.com/circle/224201/events/642692",
-    "published": true
+    "published": true,
+    "canceled": true
   },
   {
     "id": "2026-11-29_hakuin",
@@ -104,7 +106,8 @@
     "price": 500,
     "peatix": "https://peatix.com/event/5271209",
     "tunagate": "https://tunagate.com/circle/224201/events/642693",
-    "published": true
+    "published": true,
+    "canceled": true
   },
   {
     "id": "2026-12-05_zen",
