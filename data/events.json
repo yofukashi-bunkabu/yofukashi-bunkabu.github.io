@@ -78,7 +78,8 @@
     "price": 500,
     "peatix": "https://peatix.com/event/5271201",
     "tunagate": "https://tunagate.com/circle/224201/events/642691",
-    "published": true
+    "published": true,
+    "canceled": true
   },
   {
     "id": "2026-11-29_kobunsho",
@@ -91,7 +92,8 @@
     "price": 500,
     "peatix": "https://peatix.com/event/5271204",
     "tunagate": "https://tunagate.com/circle/224201/events/642692",
-    "published": true
+    "published": true,
+    "canceled": true
   },
   {
     "id": "2026-11-29_hakuin",
@@ -104,7 +106,8 @@
     "price": 500,
     "peatix": "https://peatix.com/event/5271209",
     "tunagate": "https://tunagate.com/circle/224201/events/642693",
-    "published": true
+    "published": true,
+    "canceled": true
   },
   {
     "id": "2026-12-05_zen",
@@ -117,7 +120,8 @@
     "price": 500,
     "peatix": "https://peatix.com/event/5271499",
     "tunagate": "https://tunagate.com/circle/224201/events/642756",
-    "published": true
+    "published": true,
+    "canceled": true
   },
   {
     "id": "2026-12-06_eshi",
@@ -128,7 +132,7 @@
     "place": "太田記念美術館 → 山種美術館",
     "genre": "美術館",
     "price": 500,
-    "peatix": "https://peatix.com/event/5272879",
+    "peatix": "https://peatix.com/event/5298095",
     "tunagate": "https://tunagate.com/circle/224201/events/643052",
     "published": true
   },
@@ -141,7 +145,7 @@
     "place": "横浜市歴史博物館 → 神奈川県立歴史博物館",
     "genre": "博物館",
     "price": 500,
-    "peatix": "https://peatix.com/event/5272887",
+    "peatix": "https://peatix.com/event/5298104",
     "tunagate": "https://tunagate.com/circle/224201/events/643057",
     "published": true
   },
@@ -154,7 +158,7 @@
     "place": "芭蕉記念館 → たばこと塩の博物館 → 日本民藝館",
     "genre": "美術館",
     "price": 500,
-    "peatix": "https://peatix.com/event/5272892",
+    "peatix": "https://peatix.com/event/5298106",
     "tunagate": "https://tunagate.com/circle/224201/events/643062",
     "published": true
   },
@@ -167,7 +171,7 @@
     "place": "戸栗美術館（渋谷・松濤）",
     "genre": "美術館",
     "price": 500,
-    "peatix": "https://peatix.com/event/5278350",
+    "peatix": "https://peatix.com/event/5298107",
     "tunagate": "https://tunagate.com/circle/224201/events/644420",
     "published": true,
     "end": "12:00"
@@ -181,7 +185,7 @@
     "place": "江戸東京博物館（両国）",
     "genre": "美術館",
     "price": 500,
-    "peatix": "https://peatix.com/event/5280693",
+    "peatix": "https://peatix.com/event/5298109",
     "tunagate": "https://tunagate.com/circle/224201/events/644463",
     "published": true,
     "end": "12:00"
