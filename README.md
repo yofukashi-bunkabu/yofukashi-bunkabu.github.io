@@ -20,6 +20,7 @@
 ## 作り
 - **予習シート**：`data/yoshu/<No>.json` から `/yoshu/<No>/` を作る。JSON は `../夜更文化部/運営/予習シート/作る.py <会のフォルダ>/予習シート.md` が書き出す（同時に A4 の印刷用 PDF も）。JSON がある会は、会の一覧のカードに「予習シートを読む」が出る
 - **開催レポート**：`data/reports/<No>.json`（ひな形は `_template.json`）を作って `published: true` にすると `/reports/<No>/` ができ、「これまでの会」のカードに「開催レポート」が出る。写真は `site/assets/reports/`、参加者の顔・名前は載せない
+- **参加した人の声**：`data/voices.json` に1件ずつ足す（`date`・`no`・`source`＝tunagate／peatix／direct・`stars`・`text`・`published`、本人の了承があれば `who`＝「一人で参加した方」など）。`published: true` のものだけ、トップ「はじめての方へ」に新しい順3件と件数・平均の★を出す。名前は書かない。1件もなければ何も出ない
 - **カレンダーに追加**：これからの会のカードに Google カレンダーのリンク。終わりの時刻は `events.json` の `end`（なければ開始の2時間後）
 - **検索向けの印**：トップと会の一覧に schema.org の Event（JSON-LD）を入れている
 - **共有画像（OGP）**：`site/assets/ogp.jpg`（1200×630）。作り直すときは `tools/ogp.html` を Chrome で 1200×630 に撮る
