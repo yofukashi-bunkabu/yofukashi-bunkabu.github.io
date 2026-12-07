@@ -108,6 +108,15 @@ p { margin: 0 0 16px; }
 .rev .t { font-size: 13.5px; line-height: 1.85; white-space: pre-wrap; overflow-wrap: anywhere; }
 .rev .s { color: #b0902e; font-size: 12px; letter-spacing: .1em; }
 
+/* 参加した人の声（data/voices.json） */
+.voices-sum { font-family: var(--goth); font-size: 12.5px; color: var(--haiai); margin: -4px 0 12px; }
+.voices-sum a { color: inherit; text-underline-offset: 3px; }
+.voices { display: grid; gap: 10px; margin: 0 0 32px; }
+.voice { margin: 0; background: var(--paper); padding: 18px 20px 14px; border-left: 2px solid var(--gekko); }
+.voice blockquote { margin: 0; font-size: 14.5px; line-height: 1.95; white-space: pre-wrap; overflow-wrap: anywhere; }
+.voice figcaption { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: baseline; font-family: var(--goth); font-size: 11.5px; color: var(--haiai); }
+.voice .s { color: #b0902e; font-size: 12px; letter-spacing: .1em; }
+
 /* 数字 */
 .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 0 0 20px; }
 .stat { border: 1px solid #1c233833; padding: 14px; text-align: center; }
