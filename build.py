@@ -211,6 +211,35 @@ def journal_html(articles, cfg, limit=None):
     return '<div class="arts">' + "".join(out) + "</div>"
 
 
+def load_voices(events):
+    """data/voices.json から、HP に載せてよい参加者の声（published が true のもの）を新しい順に返す。"""
+    f = ROOT / "data/voices.json"
+    if not f.exists():
+        return []
+    by_no = {e.get("no"): e for e in events}
+    rows = []
+    for v in json.loads(f.read_text(encoding="utf-8")):
+        if not v.get("published") or not v.get("text", "").strip():
+            continue
+        e = by_no.get(v.get("no"), {})
+        rows.append({**v, "place": e.get("place", "")})
+    return sorted(rows, key=lambda v: v.get("date", ""), reverse=True)
+
+
+def voices_html(voices):
+    """トップ「はじめての方へ」の中の「参加した人の声」。1件もなければ何も出さない。"""
+    if not voices:
+        return ""
+    src = {"tunagate": "つなげーと のレビュー", "peatix": "Peatix のレビュー", "direct": "主催あての感想"}
+    out = []
+    for v in voices:
+        who = f'No.{esc(v["no"])}' + (f'（{esc(v["place"])}）' if v.get("place") else "") + " に参加した方" if v.get("no") else "参加した方"
+        stars = f'<span class="s" aria-label="5段階で{int(v["stars"])}">{"★" * int(v["stars"])}</span>' if v.get("stars") else ""
+        out.append(f'<figure class="voice"><blockquote>{esc(v["text"].strip())}</blockquote>'
+                   f'<figcaption>{stars}<span>{who}｜{esc(src.get(v.get("source"), v.get("source", "")))}</span></figcaption></figure>')
+    return '<h3>参加した人の声</h3><div class="voices">' + "".join(out) + "</div>"
+
+
 def stats_html(held, venues, cfg):
     if held < cfg["stats_min"]:
         return ""
@@ -431,6 +460,7 @@ def main():
         "journal3": journal_html(articles, cfg, cfg["max_articles"]),
         "journal": journal_html(articles, cfg),
         "stats": stats_html(held, len(series), cfg),
+        "voices": voices_html(load_voices(upcoming + past)),
         "jsonld": jsonld(upcoming, cfg),
         "count_up": str(len(upcoming)),
         "count_past": str(len(past)),
