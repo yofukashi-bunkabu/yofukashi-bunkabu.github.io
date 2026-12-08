@@ -153,14 +153,15 @@
     "id": "2026-12-13_kogei",
     "no": "10",
     "date": "2026-12-13",
-    "start": "10:00",
-    "title": "芭蕉の深川から／ミニチュアと民藝へ",
-    "place": "芭蕉記念館 → たばこと塩の博物館 → 日本民藝館",
+    "start": "14:30",
+    "title": "駒場の日本民藝館で／民藝館展を観る",
+    "place": "日本民藝館（駒場）",
     "genre": "美術館",
     "price": 500,
-    "peatix": "https://peatix.com/event/5298106",
+    "peatix": "https://peatix.com/event/5311919",
     "tunagate": "https://tunagate.com/circle/224201/events/643062",
-    "published": true
+    "published": true,
+    "end": "15:45"
   },
   {
     "id": "2026-12-20_toguri",
