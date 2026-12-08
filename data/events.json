@@ -189,5 +189,47 @@
     "tunagate": "https://tunagate.com/circle/224201/events/644463",
     "published": true,
     "end": "15:30"
+  },
+  {
+    "id": "2027-01-03_hatsumode",
+    "no": "13",
+    "date": "2027-01-03",
+    "start": "09:30",
+    "title": "博物館に初もうで／国宝「松林図屛風」",
+    "place": "東京国立博物館（上野）",
+    "genre": "博物館",
+    "price": 500,
+    "peatix": "https://peatix.com/event/5311872",
+    "tunagate": "https://tunagate.com/circle/224201/events/652191",
+    "published": true,
+    "end": "12:00"
+  },
+  {
+    "id": "2027-01-09_yumeji",
+    "no": "14",
+    "date": "2027-01-09",
+    "start": "10:00",
+    "title": "竹久夢二／時代を創る表現者",
+    "place": "東京国立近代美術館（竹橋）",
+    "genre": "美術館",
+    "price": 500,
+    "peatix": "https://peatix.com/event/5311878",
+    "tunagate": "https://tunagate.com/circle/224201/events/652193",
+    "published": true,
+    "end": "12:30"
+  },
+  {
+    "id": "2027-01-23_yamazakimari",
+    "no": "15",
+    "date": "2027-01-23",
+    "start": "10:00",
+    "title": "ヤマザキマリの世界／今この瞬間を生きる",
+    "place": "世田谷文学館（芦花公園）",
+    "genre": "文学館",
+    "price": 500,
+    "peatix": "https://peatix.com/event/5311881",
+    "tunagate": "https://tunagate.com/circle/224201/events/652194",
+    "published": true,
+    "end": "12:00"
   }
 ]
