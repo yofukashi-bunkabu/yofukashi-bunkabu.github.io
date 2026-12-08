@@ -1,11 +1,12 @@
-# 毎朝6時（日本時間）と、events.json などを push したときに、窓を作り直して公開する
+# 6時間ごと（日本時間の0時・6時・12時・18時）と、events.json などを push したときに、HP を作り直して公開する
+# note に記事を書くと、遅くとも6時間で HP の「記録」に載る
 name: 窓を更新
 
 on:
   push:
     branches: [main]
   schedule:
-    - cron: "0 21 * * *"
+    - cron: "0 3,9,15,21 * * *"
   workflow_dispatch:
 
 permissions:

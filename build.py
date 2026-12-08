@@ -1,7 +1,7 @@
 """夜更文化部の HP（GitHub Pages）を作る。
 
 data/events.json（告知のときに足す）と note の RSS から、HP のページと _site/data.json を書き出す。
-GitHub Actions が毎朝6時（日本時間）と push のたびにこれを動かし、_site を GitHub Pages に出す。
+GitHub Actions が6時間ごと（日本時間の0時・6時・12時・18時）と push のたびにこれを動かし、_site を GitHub Pages に出す。
 
     python3 build.py            # _site/ に書き出す
     python3 build.py --today 2026-11-21   # 日付を指定して試す
@@ -84,7 +84,7 @@ def load_events(today, fee=None):
 
 
 def load_journal(cfg):
-    """note のマガジンの RSS から記事を取る。"""
+    """note のアカウントの RSS（たいまつが書いた記事すべて）から記事を取る。マガジンに入れていない記事も載る。"""
     if not cfg.get("note_rss"):
         return []
     root = ET.fromstring(fetch(cfg["note_rss"]))
@@ -98,6 +98,17 @@ def load_journal(cfg):
             d = parsedate_to_datetime(it.findtext("pubDate")).astimezone(JST).strftime("%Y-%m-%d")
         items.append({"title": (it.findtext("title") or "").strip(), "link": link, "date": d})
     return items
+
+
+def keep_older(articles, previous):
+    """note の RSS は新しい順に決まった本数しか出さないので、前回の一覧から、RSS に出ている最も古い記事より前のものを足して残す。
+    RSS の範囲の中で消した記事は、HP からも消える。"""
+    if not articles:
+        return articles
+    seen = {a["link"] for a in articles}
+    oldest = min(a["date"] for a in articles)
+    older = [a for a in previous if a.get("link") not in seen and a.get("date", "") < oldest and is_https(a.get("link"), "note.com")]
+    return sorted(articles + older, key=lambda a: a["date"], reverse=True)
 
 
 def previous_journal(cfg):
@@ -442,7 +453,7 @@ def main():
     upcoming, past, held = load_events(today, cfg.get("tunagate_fee"))
 
     try:
-        articles = load_journal(cfg)
+        articles = keep_older(load_journal(cfg), previous_journal(cfg))
         journal_ok = True
     except Exception as err:
         print(f"note の RSS が読めませんでした（前回の内容を使います）: {err}")
