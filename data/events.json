@@ -161,7 +161,8 @@
     "peatix": "https://peatix.com/event/5311919",
     "tunagate": "https://tunagate.com/circle/224201/events/643062",
     "published": true,
-    "end": "15:45"
+    "end": "15:45",
+    "canceled": true
   },
   {
     "id": "2026-12-20_toguri",
