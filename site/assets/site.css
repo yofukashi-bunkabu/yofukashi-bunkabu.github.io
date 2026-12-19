@@ -4,9 +4,9 @@
   --ai: #1C2338; --ai2: #232b44; --ai3: #313a57;
   --kinari: #F2EDE3; --paper: #e9e3d6;
   --gekko: #E6CF86; --yogiri: #8C93A3; --haiai: #5E6578;
-  --min: "Zen Old Mincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
-  --goth: "Zen Kaku Gothic New", "Hiragino Sans", sans-serif;
-  --num: "Cormorant Garamond", "Zen Old Mincho", serif;
+  --min: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --goth: "Noto Sans JP", "Hiragino Sans", sans-serif;
+  --num: "Cormorant Garamond", "Noto Serif JP", serif;
   --lab: "DM Mono", ui-monospace, monospace;
   --wrap: 760px;
   color-scheme: light;
