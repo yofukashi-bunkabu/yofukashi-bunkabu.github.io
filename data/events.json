@@ -176,7 +176,8 @@
     "peatix": "https://peatix.com/event/5298107",
     "tunagate": "https://tunagate.com/circle/224201/events/644420",
     "published": true,
-    "end": "12:00"
+    "end": "12:00",
+    "canceled": true
   },
   {
     "id": "2027-01-16_okyo",
