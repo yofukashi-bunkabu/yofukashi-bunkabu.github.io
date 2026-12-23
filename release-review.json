@@ -1,0 +1,16 @@
+{
+  "watch": [
+    "build.py",
+    "firestore.rules",
+    "site/**/*.html",
+    "site/**/*.js"
+  ],
+  "reviews": [
+    {
+      "date": "2026-12-23",
+      "hash": "c09ab531ad15f2da",
+      "kind": "baseline",
+      "note": "仕組みを入れた日に公開中だった版。6項目のレビューはまだしていない"
+    }
+  ]
+}

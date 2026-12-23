@@ -23,6 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: 公開前レビューの記録があるか（無ければここで止まり、いまのHPがそのまま残る）
+        run: python3 tools/release_review.py check
       - run: python3 build.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
