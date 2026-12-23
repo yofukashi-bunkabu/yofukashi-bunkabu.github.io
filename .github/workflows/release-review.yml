@@ -1,0 +1,15 @@
+# PR の段階で、公開前レビューの記録があるかを知らせる（main に入ってからは pages.yml が公開を止める）
+name: 公開前レビュー
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/release_review.py check

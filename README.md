@@ -53,6 +53,12 @@
 
 終わった会は消さずに残します（開催回数に数えるため）。
 
+## 公開前レビュー（2026-12-23〜）
+ページ・プログラム・データの守り（`release-review.json` の `watch`）を変えたら、公開の前に6項目のレビューをする。記録が無いと「窓を更新」が止まり、いまの HP がそのまま残る。会の追加・中止（`data/` だけの変更）では止まらない。
+1. スキル `public-release-review` でレビューする（走らせ方は `yofukashi-bunkabu` リポジトリの `公開前レビュー/進め方.md`）
+2. `python3 tools/release_review.py hash` の値を `release-review.json` の `reviews` に足す（`date`・`hash`・`kind`＝full／diff・`report`＝結果の置き場所。full は秋輝の OK の日付を `ok` に）
+3. このリポジトリは公開なので、見つかった穴の中身はここに書かない
+
 ## 設定（config.json）
 - `note_rss`：note のアカウントの RSS（`https://note.com/yofukashibunkabu/rss`）。マガジンに入れていない記事も含め、書いた記事が自動で並ぶ。RSS は新しい順に決まった本数しか出さないので、それより古い記事は前回公開した一覧（`data.json`）から引き継いで残す。空なら記録の枠は出ない
 - `note_url`：note のアカウントの URL（「記録をすべて note で読む」のリンク先）
