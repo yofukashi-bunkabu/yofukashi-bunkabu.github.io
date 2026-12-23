@@ -24,7 +24,8 @@
     "price": 500,
     "peatix": "https://peatix.com/event/5259218",
     "tunagate": "https://tunagate.com/circle/224201/events/639878",
-    "published": true
+    "published": true,
+    "canceled": true
   },
   {
     "id": "2026-11-12_kimura",
@@ -37,7 +38,8 @@
     "price": 500,
     "peatix": "https://peatix.com/event/5260890",
     "tunagate": "https://tunagate.com/circle/224201/events/640167",
-    "published": true
+    "published": true,
+    "canceled": true
   },
   {
     "id": "2026-11-21_furuhon",
@@ -147,7 +149,8 @@
     "price": 500,
     "peatix": "https://peatix.com/event/5298104",
     "tunagate": "https://tunagate.com/circle/224201/events/643057",
-    "published": true
+    "published": true,
+    "canceled": true
   },
   {
     "id": "2026-12-13_kogei",
