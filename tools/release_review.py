@@ -6,7 +6,7 @@ HP の動き・データの扱いを決めるファイル（release-review.json 
   python3 tools/release_review.py check   記録があるか調べる。無ければ終了コード 1（公開が止まる）
   python3 tools/release_review.py hash    いまの指紋を出す（レビューのあと reviews に足すときに使う）
 
-レビューの手順：yofukashi-bunkabu リポジトリの .claude/skills/release-review/SKILL.md
+レビュー：スキル public-release-review（走らせ方は yofukashi-bunkabu リポジトリの 公開前レビュー/進め方.md）
 """
 
 from __future__ import annotations
