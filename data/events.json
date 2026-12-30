@@ -252,5 +252,19 @@
     "tunagate": "https://tunagate.com/circle/224201/events/656976",
     "published": true,
     "end": "12:00"
+  },
+  {
+    "id": "2027-02-07_shojomanga",
+    "no": "17",
+    "date": "2027-02-07",
+    "start": "10:00",
+    "title": "少女漫画・インフィニティ／萩尾望都×山岸凉子×大和和紀 三人展",
+    "place": "国立新美術館（乃木坂）",
+    "genre": "美術館",
+    "price": 500,
+    "peatix": "https://peatix.com/event/5343319",
+    "tunagate": "https://tunagate.com/circle/224201/events/658515",
+    "published": true,
+    "end": "12:30"
   }
 ]
