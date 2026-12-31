@@ -280,5 +280,19 @@
     "tunagate": "https://tunagate.com/circle/224201/events/658814",
     "published": true,
     "end": "12:00"
+  },
+  {
+    "id": "2027-02-20_togo",
+    "no": "19",
+    "date": "2027-02-20",
+    "start": "10:00",
+    "title": "生誕130年／東郷青児展",
+    "place": "SOMPO美術館（新宿）",
+    "genre": "美術館",
+    "price": 500,
+    "peatix": "https://peatix.com/event/5344232",
+    "tunagate": "https://tunagate.com/circle/224201/events/658818",
+    "published": true,
+    "end": "12:00"
   }
 ]
