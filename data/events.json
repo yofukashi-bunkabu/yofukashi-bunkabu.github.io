@@ -266,5 +266,19 @@
     "tunagate": "https://tunagate.com/circle/224201/events/658515",
     "published": true,
     "end": "12:30"
+  },
+  {
+    "id": "2027-02-13_tokugawa",
+    "no": "18",
+    "date": "2027-02-13",
+    "start": "10:00",
+    "title": "徳川将軍家の幕末・明治／天璋院篤姫とその時代",
+    "place": "江戸東京博物館（両国）",
+    "genre": "博物館",
+    "price": 500,
+    "peatix": "https://peatix.com/event/5344212",
+    "tunagate": "https://tunagate.com/circle/224201/events/658814",
+    "published": true,
+    "end": "12:00"
   }
 ]
